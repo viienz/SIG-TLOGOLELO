@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+<title>Peta Digital Desa Tlogolelo</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-pattern" aria-hidden="true"></div>
+    <div class="header-inner">
+      <button class="kebab-toggle" id="sidebarToggle" aria-label="Buka daftar kategori">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="header-title">
+        <span class="header-eyebrow">Sistem Informasi Geografis · QR Maps</span>
+        <h1>Peta Digital Desa Tlogolelo</h1>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-body">
+
+    <!-- Sidebar drawer (toggle via kebab) -->
+    <div class="sidebar-scrim" id="sidebarScrim"></div>
+    <aside class="sidebar" id="sidebar">
+      <p class="sidebar-label">Kategori Lokasi</p>
+      <nav class="category-list" id="categoryList"></nav>
+      <div class="sidebar-footer">
+        <span class="sidebar-footer-dot"></span>
+        Tlogolelo · Hargomulyo · Kokap · Kulon Progo
+      </div>
+    </aside>
+
+    <main class="map-wrap">
+      <div id="map"></div>
+      <p class="map-hint">Klik marker untuk melihat informasi lokasi</p>
+    </main>
+
+  </div>
+
+  <!-- Panel detail: slide-in dari kanan -->
+  <div class="detail-scrim" id="detailScrim"></div>
+  <aside class="detail-panel" id="detailPanel">
+    <button class="detail-close" id="detailClose" aria-label="Tutup">✕</button>
+    <div class="detail-content">
+      <div class="detail-badge" id="detailBadge"></div>
+      <h2 id="detailNama"></h2>
+      <dl class="detail-meta">
+        <dt>Alamat</dt>
+        <dd id="detailAlamat"></dd>
+        <dt>Keterangan</dt>
+        <dd id="detailDeskripsi"></dd>
+      </dl>
+      <a class="detail-route-btn" id="detailRoute" href="#" target="_blank" rel="noopener">
+        Lihat Rute di Google Maps
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </aside>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="js/categories.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

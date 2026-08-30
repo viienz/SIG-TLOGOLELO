@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "nama": "Kantor Kalurahan Hargomulyo",
+    "kategori": "pemerintahan",
+    "alamat": "Pripih, Hargomulyo, Kokap, Kulon Progo",
+    "deskripsi": "Kantor pemerintahan Kalurahan (Desa) Hargomulyo, pusat pelayanan administrasi bagi warga di seluruh wilayah desa.",
+    "lat": -7.8685021,
+    "lng": 110.0612548
+  },
+  {
+    "id": 2,
+    "nama": "SD Muhammadiyah Tlogolelo",
+    "kategori": "pendidikan",
+    "alamat": "43J4+J4H, Tlogolelo, Hargomulyo, Kec. Kokap, Kabupaten Kulon Progo",
+    "deskripsi": "Sekolah dasar swasta berbasis Muhammadiyah yang melayani anak-anak di wilayah Tlogolelo dan sekitarnya.",
+    "lat": -7.868438,
+    "lng": 110.055359
+  },
+  {
+    "id": 3,
+    "nama": "SMP Muhammadiyah 3 Kokap",
+    "kategori": "pendidikan",
+    "alamat": "43J3+JGG, Tlogolelo, Hargomulyo, Kec. Kokap, Kabupaten Kulon Progo",
+    "deskripsi": "Sekolah menengah pertama swasta berbasis Muhammadiyah yang melayani wilayah Kecamatan Kokap.",
+    "lat": -7.868438,
+    "lng": 110.053828
+  },
+  {
+    "id": 4,
+    "nama": "Pos PAUD Melati",
+    "kategori": "pendidikan",
+    "alamat": "43J4+XRR, Jl. Tlogolelo, Tlogolelo, Hargomulyo, Kec. Kokap, Kabupaten Kulon Progo",
+    "deskripsi": "Pos pendidikan anak usia dini (PAUD) tempat kegiatan belajar dan bermain untuk balita di Dusun Tlogolelo.",
+    "lat": -7.867513,
+    "lng": 110.057016
+  },
+  {
+    "id": 5,
+    "nama": "Rumah RT 11 Dukuh Tlogolelo",
+    "kategori": "rumah_rt_rw",
+    "alamat": "Tlogolelo, Hargomulyo, Kabupaten Kulon Progo",
+    "deskripsi": "Kediaman Ketua RT 11, tempat warga mengurus keperluan administrasi tingkat RT di Dukuh Tlogolelo.",
+    "lat": -7.867662,
+    "lng": 110.055319
+  },
+  {
+    "id": 6,
+    "nama": "Rumah RT 12 Dukuh Tlogolelo",
+    "kategori": "rumah_rt_rw",
+    "alamat": "43J4+M36, Hargomulyo, Kabupaten Kulon Progo, DIY",
+    "deskripsi": "Kediaman Ketua RT 12, tempat warga mengurus keperluan administrasi tingkat RT di Dukuh Tlogolelo.",
+    "lat": -7.868333,
+    "lng": 110.055156
+  },
+  {
+    "id": 7,
+    "nama": "Rumah RT 13 Dukuh Tlogolelo",
+    "kategori": "rumah_rt_rw",
+    "alamat": "43J4+Q6M, Hargomulyo, Kabupaten Kulon Progo, DIY",
+    "deskripsi": "Kediaman Ketua RT 13, tempat warga mengurus keperluan administrasi tingkat RT di Dukuh Tlogolelo.",
+    "lat": -7.868025,
+    "lng": 110.055536
+  },
+  {
+    "id": 8,
+    "nama": "Rumah RT 14 Dukuh Tlogolelo",
+    "kategori": "rumah_rt_rw",
+    "alamat": "43J4+QH2, Hargomulyo, Kabupaten Kulon Progo, DIY",
+    "deskripsi": "Kediaman Ketua RT 14, tempat warga mengurus keperluan administrasi tingkat RT di Dukuh Tlogolelo.",
+    "lat": -7.868109,
+    "lng": 110.056384
+  },
+  {
+    "id": 9,
+    "nama": "Rumah RT 15 Dukuh Tlogolelo",
+    "kategori": "rumah_rt_rw",
+    "alamat": "43J5+M4G, Hargomulyo, Kabupaten Kulon Progo, DIY",
+    "deskripsi": "Kediaman Ketua RT 15, tempat warga mengurus keperluan administrasi tingkat RT di Dukuh Tlogolelo.",
+    "lat": -7.868308,
+    "lng": 110.057835
+  },
+  {
+    "id": 10,
+    "nama": "Rumah RT 16 Dukuh Tlogolelo",
+    "kategori": "rumah_rt_rw",
+    "alamat": "43M5+9RF, Tlogolelo, Hargomulyo, Kabupaten Kulon Progo, DIY",
+    "deskripsi": "Kediaman Ketua RT 16, tempat warga mengurus keperluan administrasi tingkat RT di Dukuh Tlogolelo.",
+    "lat": -7.866572,
+    "lng": 110.059543
+  },
+  {
+    "id": 11,
+    "nama": "Rumah RT 17 Dukuh Tlogolelo",
+    "kategori": "rumah_rt_rw",
+    "alamat": "43P4+7RV, Tlogolelo, Hargomulyo, Kabupaten Kulon Progo, DIY",
+    "deskripsi": "Kediaman Ketua RT 17, tempat warga mengurus keperluan administrasi tingkat RT di Dukuh Tlogolelo.",
+    "lat": -7.864267,
+    "lng": 110.057040
+  },
+  {
+    "id": 12,
+    "nama": "Rumah RT 18 Dukuh Tlogolelo",
+    "kategori": "rumah_rt_rw",
+    "alamat": "43M3+XRV, Tlogolelo, Hargomulyo, Kabupaten Kulon Progo, DIY",
+    "deskripsi": "Kediaman Ketua RT 18, tempat warga mengurus keperluan administrasi tingkat RT di Dukuh Tlogolelo.",
+    "lat": -7.865017,
+    "lng": 110.054535
+  },
+  {
+    "id": 13,
+    "nama": "Rumah RT 19 Dukuh Tlogolelo",
+    "kategori": "rumah_rt_rw",
+    "alamat": "43Q4+PFJ, Tlogolelo, Hargomulyo, Kabupaten Kulon Progo, DIY",
+    "deskripsi": "Kediaman Ketua RT 19, tempat warga mengurus keperluan administrasi tingkat RT di Dukuh Tlogolelo.",
+    "lat": -7.860655,
+    "lng": 110.056147
+  },
+  {
+    "id": 14,
+    "nama": "Rumah RT 20 Dukuh Tlogolelo",
+    "kategori": "rumah_rt_rw",
+    "alamat": "43Q5+M5W, Hargomulyo, Kabupaten Kulon Progo, DIY",
+    "deskripsi": "Kediaman Ketua RT 20, tempat warga mengurus keperluan administrasi tingkat RT di Dukuh Tlogolelo.",
+    "lat": -7.860751,
+    "lng": 110.057943
+  },
+  {
+    "id": 15,
+    "nama": "Rumah RW 03 Dukuh Tlogolelo",
+    "kategori": "rumah_rt_rw",
+    "alamat": "43J3+MQ7, Hargomulyo, Kabupaten Kulon Progo, DIY",
+    "deskripsi": "Kediaman Ketua RW 03, mengoordinasikan beberapa RT di wilayah Dukuh Tlogolelo.",
+    "lat": -7.868337,
+    "lng": 110.054430
+  },
+  {
+    "id": 16,
+    "nama": "Rumah RW 04 Dukuh Tlogolelo",
+    "kategori": "rumah_rt_rw",
+    "alamat": "43P3+2RC, Jl. Tlogolelo, Tlogolelo, Hargomulyo, Kec. Kokap, Kabupaten Kulon Progo, DIY 55653",
+    "deskripsi": "Kediaman Ketua RW 04, mengoordinasikan beberapa RT di wilayah Dukuh Tlogolelo.",
+    "lat": -7.864937,
+    "lng": 110.054516
+  },
+  {
+    "id": 17,
+    "nama": "Rumah Dukuh Tlogolelo",
+    "kategori": "rumah_dukuh",
+    "alamat": "43J4+XRR, Jl. Tlogolelo, Tlogolelo, Hargomulyo, Kec. Kokap, Kabupaten Kulon Progo, DIY 55653",
+    "deskripsi": "Kediaman Kepala Dukuh Tlogolelo, pusat pelayanan administrasi tingkat dusun bagi seluruh warga.",
+    "lat": -7.867513,
+    "lng": 110.057016
+  },
+  {
+    "id": 18,
+    "nama": "Masjid Jami' Tlogolelo",
+    "kategori": "tempat_ibadah",
+    "alamat": "43J4+P7F, Tlogolelo, Hargomulyo, Kec. Kokap, Kabupaten Kulon Progo, DIY 55653",
+    "deskripsi": "Masjid utama tempat ibadah dan kegiatan keagamaan warga Dusun Tlogolelo.",
+    "lat": -7.868187,
+    "lng": 110.055672
+  },
+  {
+    "id": 19,
+    "nama": "Masjid Soko Tunggal",
+    "kategori": "tempat_ibadah",
+    "alamat": "43J5+J83, Tlogolelo, Hargomulyo, Kec. Kokap, Kabupaten Kulon Progo, DIY 55653",
+    "deskripsi": "Masjid tempat ibadah dan kegiatan keagamaan warga di lingkungan sekitarnya.",
+    "lat": -7.868488,
+    "lng": 110.058297
+  },
+  {
+    "id": 20,
+    "nama": "Masjid Al Amar",
+    "kategori": "tempat_ibadah",
+    "alamat": "43M4+XGQ, Tlogolelo, Hargomulyo, Kec. Kokap, Kabupaten Kulon Progo, DIY 55653",
+    "deskripsi": "Masjid tempat ibadah dan kegiatan keagamaan warga di lingkungan sekitarnya.",
+    "lat": -7.865037,
+    "lng": 110.056359
+  },
+  {
+    "id": 21,
+    "nama": "Tlogomakmur PJ (Sentra Genteng)",
+    "kategori": "umkm",
+    "alamat": "43M3+9HQ, Jl. Tlogolelo, RT.11/RW.03, Tlogolelo, Hargomulyo, Kec. Kokap, Kabupaten Kulon Progo, DIY 55653",
+    "deskripsi": "Sentra usaha rumahan pembuatan genteng (atap tanah liat) khas Tlogolelo, dikerjakan secara tradisional oleh warga setempat. Salah satu produk unggulan UMKM dusun yang menjadi bagian penting kegiatan ekonomi warga.",
+    "lat": -7.866537,
+    "lng": 110.053984
+  },
+  {
+    "id": 22,
+    "nama": "Tempe Mbah Rohinem",
+    "kategori": "umkm",
+    "alamat": "43M5+22R, Tlogolelo, Hargomulyo, Kec. Kokap, Kabupaten Kulon Progo, DIY 55653",
+    "deskripsi": "Usaha rumahan pembuatan tempe khas Dusun Tlogolelo, diproduksi secara tradisional secara turun-temurun. Salah satu produk UMKM lokal yang menjadi ciri khas kuliner dusun.",
+    "lat": -7.867387,
+    "lng": 110.057516
+  }
+]
